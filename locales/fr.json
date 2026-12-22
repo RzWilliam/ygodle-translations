@@ -338,28 +338,28 @@
   },
   "seo": {
     "home": {
-      "title": "YGOdle - Le jeu quotidien pour deviner des cartes Yu-Gi-Oh!",
-      "description": "Testez vos connaissances Yu-Gi-Oh! avec YGOdle ! Un jeu quotidien où il faut deviner des cartes Monstre, Magie et Piège. Un nouveau défi chaque jour !",
+      "title": "YGOdle - Le Wordle Yu-Gi-Oh! du jour, devinez la carte",
+      "description": "Jouez gratuitement au Wordle Yu-Gi-Oh! : devinez le monstre, la magie et le piège du jour grâce aux indices de chaque essai. Nouvelles cartes chaque jour.",
       "keywords": "Yu-Gi-Oh, Yu-Gi-Oh français, jeu de cartes, défi quotidien, jeu de devinettes, cartes à collectionner, YGO, jeu quotidien, anime, énigme, Wordle, cartes Yu-Gi-Oh, monstres, magies, pièges"
     },
     "monsters": {
-      "title": "YGOdle - Défi des cartes Monstre",
-      "description": "Mettez-vous au défi avec les cartes Monstre de l'univers Yu-Gi-Oh!. Saurez-vous deviner le monstre du jour ?",
+      "title": "Wordle Yu-Gi-Oh! Monstre - Devinez la carte | YGOdle",
+      "description": "Devinez le monstre Yu-Gi-Oh! du jour, sans limite d'essais. Comparez type, attribut, niveau, ATK et DEF, et débloquez des indices si vous séchez.",
       "keywords": "monstres Yu-Gi-Oh, cartes Monstre, deviner une carte, Dragon Blanc aux Yeux Bleus, Magicien Sombre, monstres à effet, monstres normaux"
     },
     "spells": {
-      "title": "YGOdle - Défi des cartes Magie",
-      "description": "Testez vos connaissances des cartes Magie dans ce défi Yu-Gi-Oh! quotidien. Saurez-vous identifier la magie du jour ?",
+      "title": "Wordle Yu-Gi-Oh! Magie - La carte du jour | YGOdle",
+      "description": "Devinez la carte Magie Yu-Gi-Oh! du jour en 6 essais. Chaque essai révèle ce qui correspond à la carte mystère. Gratuit, une nouvelle magie par jour.",
       "keywords": "magies Yu-Gi-Oh, cartes Magie, Typhon d'Espace Mystique, Pot de Cupidité, magies Jeu-Rapide"
     },
     "traps": {
-      "title": "YGOdle - Défi des cartes Piège",
-      "description": "Relevez le défi des cartes Piège ! Testez vos connaissances Yu-Gi-Oh! avec des énigmes quotidiennes.",
+      "title": "Wordle Yu-Gi-Oh! Piège - La carte du jour | YGOdle",
+      "description": "Devinez la carte Piège Yu-Gi-Oh! du jour en 6 essais. Chaque essai révèle ce qui correspond à la carte mystère. Gratuit, un nouveau piège par jour.",
       "keywords": "pièges Yu-Gi-Oh, cartes Piège, Force de Miroir, Tribut Torrentiel, pièges Contre, pièges Continus"
     },
     "overUnder": {
-      "title": "YGOdle - OverUnder",
-      "description": "Saurez-vous deviner quel monstre Yu-Gi-Oh! a la plus forte ATK ? Un défi plus haut/plus bas sans fin : enchaînez les bonnes réponses !",
+      "title": "Yu-Gi-Oh! plus haut ou plus bas - Jeu d'ATK | YGOdle",
+      "description": "Quel monstre Yu-Gi-Oh! a la plus forte ATK ? Jouez à OverUnder, le jeu plus haut ou plus bas gratuit et sans fin, et battez votre meilleure série.",
       "keywords": "OverUnder, ATK, plus haut plus bas, mode infini, série de victoires, combat de monstres"
     }
   },
