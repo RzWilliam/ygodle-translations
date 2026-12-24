@@ -389,22 +389,16 @@
   },
   "whatsNew": {
     "eyebrow": "New",
-    "title": "YGOdle now speaks French!",
-    "subtitle": "And maybe your language next, with your help.",
     "cta": "Let's duel!",
+    "portuguese": {
+      "title": "YGOdle now speaks Portuguese!",
+      "subtitle": "The site and most card names are now available in Brazilian Portuguese.",
+      "button": "Play in Portuguese",
+      "suggestion": "Play in Portuguese?"
+    },
     "features": {
-      "pickLanguage": {
-        "title": "Pick your language",
-        "text": "Click a language above, or use the button at the top right of the page at any time."
-      },
-      "translatedCards": {
-        "title": "Translated cards",
-        "text": "Card names, types and descriptions use their official translations."
-      },
-      "helpTranslate": {
-        "title": "Help translate YGOdle",
-        "text": "Translations are open source: fix a mistake or add your language on <a>GitHub</a>."
-      }
+      "share": "Share your result with your friends, spoiler-free.",
+      "streak": "Play every day to grow your streak."
     }
   },
   "seo": {
