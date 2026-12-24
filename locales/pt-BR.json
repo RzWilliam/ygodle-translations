@@ -1,0 +1,652 @@
+{
+  "language": {
+    "name": "Português (Brasil)",
+    "flag": "br",
+    "switcherLabel": "Mudar idioma",
+    "helpTranslate": "Ajude a traduzir o YGOdle →"
+  },
+  "common": {
+    "na": "N/D",
+    "close": "Fechar",
+    "closeModal": "Fechar janela",
+    "gotIt": "Entendi!"
+  },
+  "header": {
+    "tagline": "O Wordle diário de Yu-Gi-Oh!"
+  },
+  "footer": {
+    "about": "Sobre",
+    "privacy": "Privacidade e dados",
+    "helpTranslate": "Ajude a traduzir"
+  },
+  "home": {
+    "feedbackAria": "Abrir janela de feedback",
+    "feedbackTitle": "Envie seu feedback",
+    "feedbackSubtitle": "Sugira novidades, avise sobre bugs ou conte o que você achou!",
+    "chooseDuel": "Escolha seu duelo"
+  },
+  "timer": {
+    "nextCards": "Próximos cards em:"
+  },
+  "modes": {
+    "monsters": {
+      "title": "Monstros",
+      "description": "Descubra o monstro do dia",
+      "seriesDescription": "Descubra o monstro de {{series}} do dia"
+    },
+    "spells": {
+      "title": "Magias",
+      "description": "Adivinhe a Magia do dia",
+      "seriesDescription": "Adivinhe a Magia de {{series}} do dia"
+    },
+    "traps": {
+      "title": "Armadilhas",
+      "description": "Desvende a Armadilha do dia",
+      "seriesDescription": "Desvende a Armadilha de {{series}} do dia"
+    },
+    "over-under": {
+      "title": "OverUnder",
+      "description": "Qual monstro tem mais ATK?",
+      "seriesDescription": "Qual monstro de {{series}} tem mais ATK?"
+    }
+  },
+  "series": {
+    "label": "Séries",
+    "badgeAria": "Série: {{series}}",
+    "pickerNote": "Cada série usa só os cards que apareceram no anime.",
+    "global": {
+      "title": "Todos os cards"
+    },
+    "dm": {
+      "title": "Yu-Gi-Oh! Duel Monsters"
+    },
+    "gx": {
+      "title": "Yu-Gi-Oh! GX"
+    },
+    "5ds": {
+      "title": "Yu-Gi-Oh! 5D's"
+    },
+    "zexal": {
+      "title": "Yu-Gi-Oh! ZEXAL"
+    },
+    "arcv": {
+      "title": "Yu-Gi-Oh! ARC-V"
+    }
+  },
+  "game": {
+    "loadingCards": "Carregando os cards do dia...",
+    "loadingCard": "Carregando o card do dia...",
+    "noCardTitle": "Nenhum card do dia",
+    "noCardText": {
+      "monsters": "Nenhum Card de Monstro do dia está disponível hoje.",
+      "spells": "Nenhum Card de Magia do dia está disponível hoje.",
+      "traps": "Nenhum Card de Armadilha do dia está disponível hoje."
+    },
+    "returnHome": "Voltar ao início",
+    "guessToday": {
+      "monsters": "Adivinhe o monstro de Yu-Gi-Oh! do dia",
+      "spells": "Adivinhe a Magia de Yu-Gi-Oh! do dia",
+      "traps": "Adivinhe a Armadilha de Yu-Gi-Oh! do dia"
+    },
+    "guessTodaySeries": {
+      "monsters": "Adivinhe o monstro de Yu-Gi-Oh! {{series}} do dia",
+      "spells": "Adivinhe a Magia de Yu-Gi-Oh! {{series}} do dia",
+      "traps": "Adivinhe a Armadilha de Yu-Gi-Oh! {{series}} do dia"
+    },
+    "howToPlay": "Como jogar",
+    "specialCases": "Casos especiais",
+    "newCard": {
+      "available": "Um novo card está disponível!",
+      "finishFirst": "Um novo card está disponível! Você pode terminar este primeiro.",
+      "play": "Jogar com o novo card"
+    }
+  },
+  "loadError": {
+    "title": "Não foi possível carregar os cards",
+    "text": "O servidor não está respondendo ou sua conexão caiu. Seu progresso está salvo.",
+    "retry": "Tentar de novo"
+  },
+  "notFound": {
+    "title": "Página não encontrada",
+    "text": "Esta página não existe ou mudou de endereço."
+  },
+  "faq": {
+    "questions": {
+      "play": "Como se joga?",
+      "guesses": "Quantos palpites eu tenho?",
+      "change": "Quando o card muda?",
+      "end": "Quando a partida termina?",
+      "dailyCard": "Existe um card do dia?",
+      "account": "Preciso de uma conta?"
+    },
+    "answers": {
+      "monsters": {
+        "play": "Digite o nome de qualquer monstro de {{game}} e confirme. Cada palpite é comparado com o card do dia em sete pistas: categoria, tipo, Nível, ATK, DEF, Atributo e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o valor do card misterioso é maior ou menor.",
+        "guesses": "Quantos você quiser. Duas dicas são liberadas depois de 5 palpites, e mais duas depois de 10."
+      },
+      "spells": {
+        "play": "Digite o nome de qualquer Card de Magia de {{game}} e confirme. Cada palpite é comparado com o card do dia em duas pistas: categoria e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o ano do card misterioso é maior ou menor.",
+        "guesses": "Seis. Não há dicas para liberar, mas a imagem desfocada do card misterioso fica mais nítida a cada palpite."
+      },
+      "traps": {
+        "play": "Digite o nome de qualquer Card de Armadilha de {{game}} e confirme. Cada palpite é comparado com o card do dia em duas pistas: categoria e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o ano do card misterioso é maior ou menor.",
+        "guesses": "Seis. Não há dicas para liberar, mas a imagem desfocada do card misterioso fica mais nítida a cada palpite."
+      },
+      "overUnder": {
+        "play": "Dois monstros de {{game}} aparecem lado a lado, mas só o ATK do monstro da esquerda é mostrado. Diga se o ATK do monstro da direita é maior, igual ou menor.",
+        "end": "No seu primeiro erro. Até lá, o monstro da direita passa para a esquerda e um novo aparece.",
+        "dailyCard": "Não. Os monstros são sorteados, então você pode jogar quantas vezes quiser.",
+        "account": "Não. Seu recorde fica salvo no seu navegador."
+      },
+      "change": "Todos os dias às {{time}}, no seu horário local.",
+      "changeStatic": "Um novo card chega todos os dias. A contagem regressiva mostra quando.",
+      "account": "Não. Seu progresso fica salvo no seu navegador."
+    }
+  },
+  "search": {
+    "placeholder": {
+      "monsters": "Busque um monstro...",
+      "spells": "Busque uma Magia...",
+      "traps": "Busque uma Armadilha..."
+    },
+    "noResults": "Nenhum card encontrado para \"{{query}}\""
+  },
+  "cardFields": {
+    "type": "Categoria",
+    "race": "Tipo",
+    "level": "Nível",
+    "levelShort": "NV",
+    "atk": "ATK",
+    "def": "DEF",
+    "attribute": "Atributo",
+    "releaseYear": "Ano de lançamento",
+    "year": "Ano"
+  },
+  "gridHeaders": {
+    "card": "CARD",
+    "type": "CATEGORIA",
+    "race": "TIPO",
+    "level": "NÍVEL",
+    "atk": "ATK",
+    "def": "DEF",
+    "attribute": "ATRIBUTO",
+    "releaseYear": "ANO"
+  },
+  "gridTooltips": {
+    "level": "Monstros Xyz usam a Classe como Nível. Valor ausente = 0",
+    "atk": "ATK desconhecido (?) = -1. Valor ausente = 0",
+    "def": "DEF desconhecida (?) = -1. Monstros Link = 0. Valor ausente = 0",
+    "releaseYear": "Só o ano de lançamento no TCG. Cards exclusivos do OCG mostram N/D (menor valor)"
+  },
+  "grid": {
+    "guessNumber": "Palpite nº {{number}}",
+    "mysteryCard": "Card misterioso",
+    "clickFullSize": "Clique para ampliar",
+    "cardClarity": "Nitidez do card"
+  },
+  "summary": {
+    "title": "O que você já sabe",
+    "guessCount_one": "{{count}} palpite",
+    "guessCount_other": "{{count}} palpites",
+    "ruledOutCount_one": "{{count}} descartado",
+    "ruledOutCount_other": "{{count}} descartados",
+    "ruledOutList": "Descartados: {{values}}"
+  },
+  "hints": {
+    "title": "Dicas disponíveis",
+    "newCount_one": "{{count}} nova",
+    "newCount_other": "{{count}} novas",
+    "tier2Teaser_one": "Mais {{count}} dica é liberada depois de {{threshold}} tentativas",
+    "tier2Teaser_other": "Mais {{count}} dicas são liberadas depois de {{threshold}} tentativas",
+    "unlocksAt_one": "Liberada com {{count}} tentativa",
+    "unlocksAt_other": "Liberada com {{count}} tentativas",
+    "reveal": "Revelar",
+    "tier": "Nível {{tier}}",
+    "noArchetype": "Sem arquétipo",
+    "noDescription": "Nenhuma descrição disponível",
+    "descriptionLanguageNotice": "Algumas descrições de cards ainda não estão disponíveis em todos os idiomas e aparecem em inglês. Desculpe!",
+    "labels": {
+      "archetype": "Arquétipo",
+      "description": "Descrição",
+      "initials": "Iniciais",
+      "image": "Imagem"
+    }
+  },
+  "result": {
+    "won": "Parabéns!",
+    "lost": "Fim de jogo!",
+    "cardWas": "O card era:",
+    "solvedIn_one": "Você acertou em {{count}} palpite!",
+    "solvedIn_other": "Você acertou em {{count}} palpites!"
+  },
+  "gameEnd": {
+    "tryNext": "Jogue também:",
+    "allCompleted": "Todos os modos concluídos!",
+    "backHome": "Voltar ao início",
+    "todayProgress": "Progresso de hoje",
+    "modesCount": "{{played}}/{{total}} modos"
+  },
+  "streak": {
+    "days_one": "Primeiro dia da sequência!",
+    "days_other": "{{count}} dias seguidos",
+    "best_one": "Melhor sequência: {{count}} dia",
+    "best_other": "Melhor sequência: {{count}} dias"
+  },
+  "share": {
+    "button": "Compartilhar resultado",
+    "copied": "Resultado copiado!",
+    "copyManually": "Copie seu resultado:",
+    "won_one": "YGOdle {{mode}} #{{day}}: acertei em {{count}} palpite",
+    "won_other": "YGOdle {{mode}} #{{day}}: acertei em {{count}} palpites",
+    "lost_one": "YGOdle {{mode}} #{{day}}: não acertei em {{count}} palpite",
+    "lost_other": "YGOdle {{mode}} #{{day}}: não acertei em {{count}} palpites",
+    "streak_one": "Sequência: {{count}} dia",
+    "streak_other": "Sequência: {{count}} dias"
+  },
+  "stats": {
+    "title": "Suas estatísticas: {{mode}}",
+    "played_one": "{{count}} partida",
+    "played_other": "{{count}} partidas",
+    "winRate": "{{rate}}% de acertos",
+    "distribution": "Palpites usados"
+  },
+  "previousDay": {
+    "title": "O card de ontem era",
+    "notFound": {
+      "monsters": "Nenhum Card de Monstro encontrado para ontem.",
+      "spells": "Nenhum Card de Magia encontrado para ontem.",
+      "traps": "Nenhum Card de Armadilha encontrado para ontem."
+    }
+  },
+  "overUnder": {
+    "loading": "Carregando os monstros...",
+    "noImage": "Sem imagem",
+    "gameOver": "Fim de jogo!",
+    "betterLuck": "Mais sorte na próxima, duelista",
+    "streak": "Sequência",
+    "best": "Recorde",
+    "playAgain": "Jogar de novo",
+    "instruction": "O monstro da direita tem ATK <higher>maior</higher>, <equal>igual</equal> ou <lower>menor</lower> que o da esquerda?",
+    "vs": "VS",
+    "correct": "Certo!",
+    "nextLoading": "Carregando o próximo card...",
+    "wrong": "Errado!",
+    "higher": "Maior",
+    "equal": "Igual",
+    "lower": "Menor"
+  },
+  "howToPlay": {
+    "eyebrow": "Como jogar · {{mode}}",
+    "cta": "Entendi! Bora jogar",
+    "howItWorks": "Como funciona",
+    "cluesTitle": "Pistas após cada palpite",
+    "colorGuide": "Guia de cores",
+    "colorCorrect": "Combinação perfeita: esta pista está certa!",
+    "colorIncorrect": "Não combina: esta pista está errada",
+    "colorArrow": "O valor do card misterioso é maior ↑ ou menor ↓",
+    "facts": {
+      "attempts": "tentativas",
+      "cluesPerGuess": "pistas por palpite",
+      "newCardDaily": "novo card por dia",
+      "imageUnblurs": "imagem mais nítida"
+    },
+    "clues": {
+      "typeExamples": "Fusão, Sincro, Efeito…",
+      "raceExamples": "Besta, Máquina, Guerreiro…",
+      "attributeExamples": "TREVAS, LUZ, TERRA…",
+      "higherLower": "Maior ↑ ou menor ↓"
+    },
+    "modes": {
+      "monsters": {
+        "label": "Monstro",
+        "objective": "Adivinhe o Card de Monstro do dia",
+        "steps": [
+          "Todos os dias, um novo Card de Monstro misterioso é revelado.",
+          "Digite o nome de qualquer monstro de Yu-Gi-Oh! na barra de busca para dar um palpite.",
+          "Leia cada pista para fechar o cerco ao monstro misterioso.",
+          "Continue tentando até encontrar o card exato!"
+        ]
+      },
+      "spells": {
+        "label": "Magia",
+        "objective": "Descubra o Card de Magia do dia em até 6 tentativas",
+        "steps": [
+          "Todos os dias, um novo Card de Magia misterioso fica disponível.",
+          "Busque o nome de qualquer Card de Magia de Yu-Gi-Oh! para dar seu palpite.",
+          "A imagem do card começa totalmente desfocada e fica mais nítida a cada palpite.",
+          "Planeje bem seus palpites: vá por eliminação e use a lógica!"
+        ]
+      },
+      "traps": {
+        "label": "Armadilha",
+        "objective": "Descubra o Card de Armadilha do dia em até 6 tentativas",
+        "steps": [
+          "Cada dia traz um novo Card de Armadilha misterioso para descobrir.",
+          "Digite o nome de qualquer Card de Armadilha de Yu-Gi-Oh! para dar seu palpite.",
+          "A imagem fica menos desfocada a cada tentativa: use as pistas visuais!",
+          "Pense nas relações entre os cards e nas mecânicas do jogo, e faça cada palpite valer."
+        ]
+      }
+    }
+  },
+  "specialCases": {
+    "eyebrow": "Casos especiais",
+    "titleMonsters": "Como os monstros são comparados",
+    "titleCards": "Como os cards são comparados",
+    "subtitleMonsters": "Yu-Gi-Oh! tem muitos monstros especiais. Veja como eles são tratados para que toda comparação seja justa.",
+    "subtitleCards": "Entenda como funciona a comparação do ano de lançamento para todos os cards.",
+    "footnote": "Essas conversões permitem comparar todos os monstros de forma justa, seja qual for a categoria deles.",
+    "items": {
+      "xyz": {
+        "title": "Monstros Xyz",
+        "rule": "Classe = Nível",
+        "description": "Monstros Xyz não têm Nível, e sim Classe. Na comparação, a Classe é tratada como Nível.",
+        "examples": [
+          "Número 39: Utopia (Classe 4 = Nível 4)",
+          "Dragão Cibernético Nova (Classe 5 = Nível 5)"
+        ]
+      },
+      "link": {
+        "title": "Monstros Link",
+        "rule": "Link = Nível · DEF = 0",
+        "description": "Monstros Link não têm Nível/Classe nem DEF. O Nível é igual ao Valor Link, e a DEF vale 0.",
+        "examples": [
+          "S:P Little Knight (Nível 2, DEF 0)",
+          "Acessocodificar Transmissor (Nível 4, DEF 0)"
+        ]
+      },
+      "unknownStats": {
+        "title": "ATK/DEF desconhecidos",
+        "rule": "? = -1",
+        "description": "Monstros com \"?\" em ATK ou DEF são tratados como -1 na comparação.",
+        "examples": [
+          "Slifer, o Dragão Celeste (?/? = -1/-1)",
+          "O Calculador (?/0 = -1/0)"
+        ]
+      },
+      "nullValues": {
+        "title": "Valores ausentes",
+        "rule": "Ausente = 0",
+        "description": "Monstros sem valor de Nível/Classe/ATK/DEF são tratados como 0 na comparação.",
+        "examples": [
+          "Alguns monstros especiais não têm todos os valores",
+          "Eles são definidos automaticamente como 0"
+        ]
+      },
+      "releaseYear": {
+        "title": "Ano de lançamento (TCG)",
+        "rule": "Só OCG = mínimo",
+        "description": "O ano de lançamento é o do TCG (Trading Card Game). Cards que só saíram no OCG (Official Card Game) e nunca chegaram ao TCG mostram \"N/D\" e contam como o menor valor possível na comparação.",
+        "examples": [
+          "Cards exclusivos do OCG mostram \"N/D\" (menor valor)",
+          "Cards do TCG mostram o ano real de lançamento"
+        ]
+      }
+    }
+  },
+  "about": {
+    "eyebrow": "Sobre",
+    "subtitle": "O jogo diário de adivinhar cards de Yu-Gi-Oh!",
+    "madeByFans": "Feito por fãs, para fãs",
+    "thanks": "Valeu por jogar!",
+    "welcome": "Boas-vindas ao <strong>YGOdle</strong>! Teste seus conhecimentos sobre o universo do card game e descubra um novo card todos os dias.",
+    "howToPlay": "Como jogar",
+    "steps": [
+      "Escolha uma série e um modo de jogo na página inicial",
+      "Busque um card e confirme seu palpite",
+      "Use as pistas coloridas (categoria, ATK, Nível…) para chegar mais perto",
+      "Encontre o card com o mínimo de tentativas!"
+    ],
+    "gameModes": "Modos de jogo",
+    "modeDescriptions": {
+      "monsters": "Adivinhe o monstro do dia",
+      "spells": "Adivinhe a Magia do dia",
+      "traps": "Adivinhe a Armadilha do dia",
+      "over-under": "ATK maior ou menor?"
+    },
+    "series": "Séries",
+    "seriesText": "Jogue com todos os cards já lançados ou só com os que apareceram no seu anime favorito.",
+    "credits": "Créditos",
+    "hugeThanks": "Um enorme obrigado a",
+    "creditTexts": {
+      "ygoprodeck": "por fornecer todos os dados dos cards e hospedar as imagens usadas neste jogo. Sem a API e o trabalho deles, o YGOdle não existiria!",
+      "yugipedia": "e a seus colaboradores pelos registros incrivelmente detalhados do anime, que nos dizem quais cards apareceram em cada série."
+    },
+    "disclaimer": "Todas as imagens e dados dos cards são propriedade da Konami. Este projeto é feito por fãs para fãs e não tem vínculo com a Konami nem com o Yu-Gi-Oh! Trading Card Game oficial."
+  },
+  "whatsNew": {
+    "eyebrow": "Novidade",
+    "title": "O YGOdle agora fala português!",
+    "subtitle": "E, com a sua ajuda, outros idiomas podem vir em breve.",
+    "cta": "É hora do duelo!",
+    "features": {
+      "pickLanguage": {
+        "title": "Escolha seu idioma",
+        "text": "Clique em um idioma acima ou use, a qualquer momento, o botão no canto superior direito da página."
+      },
+      "translatedCards": {
+        "title": "Cards traduzidos",
+        "text": "Os nomes, tipos e descrições dos cards usam as traduções oficiais."
+      },
+      "helpTranslate": {
+        "title": "Ajude a traduzir o YGOdle",
+        "text": "As traduções são de código aberto: corrija um erro ou adicione seu idioma no <a>GitHub</a>."
+      }
+    }
+  },
+  "seo": {
+    "home": {
+      "title": "YGOdle - Wordle de Yu-Gi-Oh!: adivinhe a carta do dia",
+      "description": "Jogue grátis o Wordle de Yu-Gi-Oh!, no estilo do Termo: adivinhe o monstro, a magia e a armadilha do dia com as pistas de cada palpite. Cartas novas todo dia.",
+      "keywords": "Yu-Gi-Oh, Yu-Gi-Oh em português, yugioh wordle, termo yugioh, quiz yugioh, cartas yugioh, jogo de cartas, jogo diário, adivinhar cartas, YGO, anime, monstros, magias, armadilhas"
+    },
+    "monsters": {
+      "title": "Wordle de Yu-Gi-Oh! - Adivinhe o monstro do dia | YGOdle",
+      "description": "Adivinhe o monstro de Yu-Gi-Oh! do dia, sem limite de palpites. Compare tipo, atributo, nível, ATK e DEF e libere dicas quando travar.",
+      "keywords": "monstros Yu-Gi-Oh, cartas de monstro, adivinhar carta yugioh, Dragão Branco de Olhos Azuis, Mago Negro, monstros de efeito, monstros normais"
+    },
+    "spells": {
+      "title": "Wordle de Yu-Gi-Oh! - Adivinhe a magia do dia | YGOdle",
+      "description": "Adivinhe a carta de magia de Yu-Gi-Oh! do dia em 6 tentativas. Cada palpite mostra o que combina com a carta misteriosa. Grátis, uma magia nova por dia.",
+      "keywords": "magias Yu-Gi-Oh, cartas de magia, Tufão Espacial Místico, Pote da Ganância, magias rápidas"
+    },
+    "traps": {
+      "title": "Wordle de Yu-Gi-Oh! - Adivinhe a armadilha | YGOdle",
+      "description": "Adivinhe a carta de armadilha de Yu-Gi-Oh! do dia em 6 tentativas. Cada palpite mostra o que combina com a carta misteriosa. Grátis, uma nova por dia.",
+      "keywords": "armadilhas Yu-Gi-Oh, cartas de armadilha, Força do Espelho, Tributo Torrencial, armadilhas de resposta, armadilhas contínuas"
+    },
+    "overUnder": {
+      "title": "Yu-Gi-Oh! maior ou menor - Jogo de ATK | YGOdle",
+      "description": "Qual monstro de Yu-Gi-Oh! tem mais ATK? Jogue OverUnder, o jogo de maior ou menor grátis e sem fim, e bata seu recorde.",
+      "keywords": "OverUnder, ATK, maior ou menor, modo infinito, sequência, batalha de monstros"
+    }
+  },
+  "privacy": {
+    "eyebrow": "Privacidade",
+    "title": "Política de armazenamento de dados e rastreamento",
+    "lastUpdated": "Última atualização: 22 de dezembro de 2026",
+    "footer": "Respeitamos sua privacidade e temos o compromisso de proteger seus dados",
+    "thanks": "Obrigado por jogar YGOdle!",
+    "intro": "Esta política explica quais tecnologias usamos para armazenar dados e medir o uso do nosso site. O site usa principalmente o armazenamento local do navegador (e não cookies tradicionais) para guardar os dados do jogo no seu dispositivo, além de ferramentas de análise que respeitam a privacidade para entender como os jogadores usam o site. Nenhum dos dados que armazenamos localmente contém informações que identifiquem você.",
+    "highlights": {
+      "noAccount": {
+        "title": "Sem conta",
+        "text": "Nenhum cadastro necessário"
+      },
+      "onDevice": {
+        "title": "No seu dispositivo",
+        "text": "O progresso fica no seu navegador"
+      },
+      "noPersonalData": {
+        "title": "Sem dados pessoais",
+        "text": "Só estatísticas anônimas"
+      }
+    },
+    "definitionsTitle": "Definições",
+    "definitions": {
+      "company": {
+        "term": "Empresa",
+        "text": "Refere-se ao YGOdle (\"Nós\" ou \"Nosso\" nesta política)"
+      },
+      "localStorage": {
+        "term": "Armazenamento local",
+        "text": "Tecnologia do navegador que permite que os sites guardem dados localmente no navegador do usuário"
+      },
+      "analytics": {
+        "term": "Análise de uso",
+        "text": "Serviços que coletam e analisam dados sobre como os usuários interagem com o nosso site"
+      },
+      "website": {
+        "term": "Site",
+        "text": "YGOdle, acessível em"
+      }
+    },
+    "technologiesTitle": "Tecnologias de armazenamento que usamos",
+    "tags": {
+      "persistent": "Persistente",
+      "administeredByUs": "Administrado por nós",
+      "thirdPartyAnalytics": "Análise de terceiros",
+      "thirdPartyCookies": "Cookies de terceiros",
+      "administeredBy": "Administrado por {{company}}"
+    },
+    "technologies": {
+      "localStorage": {
+        "name": "Armazenamento local",
+        "text": "Usamos o armazenamento local do seu navegador para lembrar seu progresso (em cada série e modo), a série e o idioma escolhidos, impedir que o mesmo card seja jogado várias vezes por dia e guardar seu histórico de partidas. Esses dados ficam no seu dispositivo e não são enviados aos nossos servidores.",
+        "dailyTotals": "Além disso, nossos servidores guardam totais diários anônimos: palpites dados, partidas iniciadas, terminadas e compartilhadas, e jogadores que já tinham jogado em um dia anterior. Só o evento, o card, o modo, a série e o dia são enviados: nenhum identificador, e nunca o seu histórico de partidas."
+      },
+      "vercel": {
+        "text": "Usamos o Vercel Analytics para entender como os usuários interagem com o nosso site. Esse serviço coleta dados de uso anônimos, como visualizações de página, interações e métricas de desempenho. O Vercel Analytics respeita a privacidade: não usa cookies nem coleta informações pessoais. <a>Saiba mais</a>"
+      },
+      "google": {
+        "name": "Google Analytics (opcional)",
+        "text": "Quando disponível, podemos usar o Google Analytics para medir o engajamento dos jogadores, as taxas de conclusão das partidas e o desempenho do site. Você pode desativá-lo instalando o <a>complemento do navegador para desativação do Google Analytics</a>."
+      }
+    },
+    "choicesTitle": "Suas opções de privacidade",
+    "choices": {
+      "localStorage": {
+        "title": "Armazenamento local",
+        "text": "Você pode limpar o armazenamento local do navegador quando quiser. Isso apaga seu progresso no jogo."
+      },
+      "analytics": {
+        "title": "Análise de uso",
+        "text": "O Vercel Analytics não exige desativação. Para o Google Analytics, use o complemento de desativação ou desative o JavaScript."
+      },
+      "browser": {
+        "title": "Configurações do navegador",
+        "text": "A maioria dos navegadores permite limpar os dados armazenados, bloquear o JavaScript ou usar o modo privado."
+      }
+    },
+    "contactTitle": "Fale conosco",
+    "contactText": "Alguma dúvida sobre esta política? Escreva para"
+  },
+  "feedback": {
+    "title": "Envie seu feedback",
+    "subtitle": "Ajude a melhorar o YGOdle: toda sugestão conta!",
+    "thanksTitle": "Valeu, duelista!",
+    "thanksText": "Recebemos seu feedback. Muito obrigado!",
+    "cooldownTitle": "Valeu pela empolgação!",
+    "cooldownText": "Você poderá enviar outro feedback em <strong>{{duration}}</strong>.",
+    "minutes_one": "{{count}} minuto",
+    "minutes_other": "{{count}} minutos",
+    "errorCooldown": "Aguarde {{duration}} antes de enviar outro feedback.",
+    "errorGeneric": "Algo deu errado. Tente de novo.",
+    "kindLabel": "Que tipo de feedback?",
+    "messageLabel": "Conte mais",
+    "sending": "Enviando…",
+    "send": "Enviar feedback",
+    "categories": {
+      "bug": {
+        "label": "Relatar um bug",
+        "placeholder": "Descreva o bug: o que aconteceu e o que você esperava…"
+      },
+      "feature": {
+        "label": "Nova ideia",
+        "placeholder": "Que novidade você gostaria de ver? Descreva em detalhes…"
+      },
+      "improvement": {
+        "label": "Melhoria",
+        "placeholder": "O que podemos fazer melhor? Dê todos os detalhes que quiser…"
+      },
+      "other": {
+        "label": "Outro",
+        "placeholder": "O que você quiser dizer sobre o YGOdle…"
+      }
+    }
+  },
+  "cardValues": {
+    "attributes": {
+      "DARK": "TREVAS",
+      "LIGHT": "LUZ",
+      "EARTH": "TERRA",
+      "WATER": "ÁGUA",
+      "FIRE": "FOGO",
+      "WIND": "VENTO",
+      "DIVINE": "DIVINO"
+    },
+    "races": {
+      "Aqua": "Aqua",
+      "Beast": "Besta",
+      "Beast-Warrior": "Besta-Guerreira",
+      "Creator-God": "Deus Criador",
+      "Cyberse": "Ciberso",
+      "Dinosaur": "Dinossauro",
+      "Divine-Beast": "Besta Divina",
+      "Dragon": "Dragão",
+      "Fairy": "Fada",
+      "Fiend": "Demônio",
+      "Fish": "Peixe",
+      "Illusion": "Ilusão",
+      "Insect": "Inseto",
+      "Machine": "Máquina",
+      "Plant": "Planta",
+      "Psychic": "Psíquico",
+      "Pyro": "Piro",
+      "Reptile": "Réptil",
+      "Rock": "Rocha",
+      "Sea Serpent": "Serpente Marinha",
+      "Spellcaster": "Mago",
+      "Thunder": "Trovão",
+      "Warrior": "Guerreiro",
+      "Winged Beast": "Besta Alada",
+      "Wyrm": "Wyrm",
+      "Zombie": "Zumbi"
+    },
+    "spellRaces": {
+      "Normal": "Normal",
+      "Continuous": "Contínua",
+      "Equip": "de Equipamento",
+      "Field": "de Campo",
+      "Quick-Play": "Rápida",
+      "Ritual": "de Ritual"
+    },
+    "trapRaces": {
+      "Normal": "Normal",
+      "Continuous": "Contínua",
+      "Counter": "de Resposta"
+    },
+    "monsterTypeWords": {
+      "Normal": "Normal",
+      "Effect": "de Efeito",
+      "Fusion": "de Fusão",
+      "Ritual": "de Ritual",
+      "Synchro": "Sincro",
+      "XYZ": "Xyz",
+      "Xyz": "Xyz",
+      "Link": "Link",
+      "Pendulum": "Pêndulo",
+      "Tuner": "Regulador",
+      "Flip": "de Virar",
+      "Toon": "Toon",
+      "Spirit": "Espírito",
+      "Union": "União",
+      "Gemini": "Gêmeos"
+    },
+    "typeFormat": {
+      "monster": "Monstro {{words}}",
+      "spell": "Magia {{words}}",
+      "trap": "Armadilha {{words}}"
+    }
+  }
+}

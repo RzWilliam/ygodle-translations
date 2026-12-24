@@ -82,7 +82,54 @@
       "traps": "Guess today's Yu-Gi-Oh! {{series}} trap card"
     },
     "howToPlay": "How to Play",
-    "specialCases": "Special Cases"
+    "specialCases": "Special Cases",
+    "newCard": {
+      "available": "A new card is available!",
+      "finishFirst": "A new card is available! You can finish this one first.",
+      "play": "Play the new card"
+    }
+  },
+  "loadError": {
+    "title": "Couldn't load the cards",
+    "text": "The server isn't responding or your connection was interrupted. Your progress is safe.",
+    "retry": "Try again"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page doesn't exist, or it has moved."
+  },
+  "faq": {
+    "questions": {
+      "play": "How do you play?",
+      "guesses": "How many guesses do I have?",
+      "change": "When does the card change?",
+      "end": "When does the game end?",
+      "dailyCard": "Is there a card of the day?",
+      "account": "Do I need an account?"
+    },
+    "answers": {
+      "monsters": {
+        "play": "Type the name of any {{game}} monster and submit it. Each guess is compared with the card of the day on seven clues: type, race, level, ATK, DEF, attribute and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card is higher or lower.",
+        "guesses": "As many as you need. Two hints unlock after 5 guesses, and two more after 10."
+      },
+      "spells": {
+        "play": "Type the name of any {{game}} Spell Card and submit it. Each guess is compared with the card of the day on two clues: type and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card's year is higher or lower.",
+        "guesses": "Six. There are no hints to unlock, but the blurred picture of the mystery card gets clearer after each guess."
+      },
+      "traps": {
+        "play": "Type the name of any {{game}} Trap Card and submit it. Each guess is compared with the card of the day on two clues: type and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card's year is higher or lower.",
+        "guesses": "Six. There are no hints to unlock, but the blurred picture of the mystery card gets clearer after each guess."
+      },
+      "overUnder": {
+        "play": "Two {{game}} monsters appear side by side, but only the ATK of the left one is shown. Decide whether the ATK of the right one is higher, equal or lower.",
+        "end": "At your first wrong answer. Until then, the monster on the right moves to the left and a new one appears.",
+        "dailyCard": "No. The monsters are drawn at random, so you can play as often as you like.",
+        "account": "No. Your best streak stays in your browser."
+      },
+      "change": "Every day at {{time}}, your time.",
+      "changeStatic": "A new card arrives every day. The countdown shows when.",
+      "account": "No. Your progress stays in your browser."
+    }
   },
   "search": {
     "placeholder": {
@@ -166,6 +213,30 @@
     "backHome": "Back to Home",
     "todayProgress": "Today's Progress",
     "modesCount": "{{played}}/{{total}} modes"
+  },
+  "streak": {
+    "days_one": "First day of the streak!",
+    "days_other": "{{count}} days in a row",
+    "best_one": "Best streak: {{count}} day",
+    "best_other": "Best streak: {{count}} days"
+  },
+  "share": {
+    "button": "Share my result",
+    "copied": "Result copied!",
+    "copyManually": "Copy your result:",
+    "won_one": "YGOdle {{mode}} #{{day}}: solved in {{count}} guess",
+    "won_other": "YGOdle {{mode}} #{{day}}: solved in {{count}} guesses",
+    "lost_one": "YGOdle {{mode}} #{{day}}: not found in {{count}} guess",
+    "lost_other": "YGOdle {{mode}} #{{day}}: not found in {{count}} guesses",
+    "streak_one": "Streak: {{count}} day",
+    "streak_other": "Streak: {{count}} days"
+  },
+  "stats": {
+    "title": "Your stats: {{mode}}",
+    "played_one": "{{count}} game",
+    "played_other": "{{count}} games",
+    "winRate": "{{rate}}% solved",
+    "distribution": "Guesses needed"
   },
   "previousDay": {
     "title": "Yesterday's card was",
@@ -338,35 +409,35 @@
   },
   "seo": {
     "home": {
-      "title": "YGOdle - Daily Yu-Gi-Oh! Card Guessing Game",
-      "description": "Test your Yu-Gi-Oh! knowledge with YGOdle! A daily card guessing game where you identify monsters, spells, and trap cards. New challenges every day!",
+      "title": "YGOdle - Daily Yu-Gi-Oh! Wordle, Card Guessing Game",
+      "description": "Play the free daily Yu-Gi-Oh! Wordle: guess the monster, spell and trap card of the day from the clues in each guess. New cards every day, no account needed.",
       "keywords": "Yu-Gi-Oh, card game, daily challenge, guessing game, trading cards, YGO, daily game, anime, puzzle, Wordle, Yu-Gi-Oh cards, monsters, spells, traps"
     },
     "monsters": {
-      "title": "YGOdle - Monster Card Challenge",
-      "description": "Challenge yourself with monster cards from the Yu-Gi-Oh! universe. Can you guess today's monster card?",
+      "title": "Yu-Gi-Oh! Monster Wordle - Guess the Daily Card | YGOdle",
+      "description": "Guess the Yu-Gi-Oh! monster of the day with unlimited attempts. Compare type, attribute, level, ATK and DEF, and unlock hints when you get stuck.",
       "keywords": "Yu-Gi-Oh monsters, monster cards, card guessing, Blue-Eyes White Dragon, Dark Magician, Effect monsters, Normal monsters"
     },
     "spells": {
-      "title": "YGOdle - Spell Card Challenge",
-      "description": "Test your knowledge of spell cards in this daily Yu-Gi-Oh! challenge. Can you identify today's spell?",
+      "title": "Yu-Gi-Oh! Spell Card Wordle - Daily Puzzle | YGOdle",
+      "description": "Guess the Yu-Gi-Oh! Spell Card of the day in 6 attempts. Each guess tells you what matches the mystery card. Free, with a new spell every day.",
       "keywords": "Yu-Gi-Oh spells, spell cards, magic cards, Mystical Space Typhoon, Pot of Greed, Quick-Play spells"
     },
     "traps": {
-      "title": "YGOdle - Trap Card Challenge",
-      "description": "Face the trap card challenge! Test your Yu-Gi-Oh! knowledge with daily trap card puzzles.",
+      "title": "Yu-Gi-Oh! Trap Card Wordle - Daily Puzzle | YGOdle",
+      "description": "Guess the Yu-Gi-Oh! Trap Card of the day in 6 attempts. Each guess tells you what matches the mystery card. Free, with a new trap every day.",
       "keywords": "Yu-Gi-Oh traps, trap cards, Mirror Force, Torrential Tribute, Counter traps, Continuous traps"
     },
     "overUnder": {
-      "title": "YGOdle - OverUnder",
-      "description": "Can you guess which Yu-Gi-Oh! monster has the higher ATK? An endless higher/lower challenge — build your streak!",
+      "title": "Yu-Gi-Oh! Higher or Lower - ATK Guessing Game | YGOdle",
+      "description": "Which Yu-Gi-Oh! monster has the higher ATK? Play OverUnder, the free and endless higher or lower game, and build your best streak.",
       "keywords": "OverUnder, ATK, higher lower, endless mode, streak, monster battle"
     }
   },
   "privacy": {
     "eyebrow": "Privacy",
     "title": "Data Storage & Tracking Policy",
-    "lastUpdated": "Last updated: October 27, 2026",
+    "lastUpdated": "Last updated: December 22, 2026",
     "footer": "We respect your privacy and are committed to protecting your data",
     "thanks": "Thank you for playing YGOdle!",
     "intro": "This policy explains what technologies we use to store data and track usage on our website. Our website primarily uses browser local storage (not traditional cookies) to store game data on your device, and privacy-focused analytics to understand how players use it. None of the data we store locally contains personally identifiable information.",
@@ -393,7 +464,8 @@
     "technologies": {
       "localStorage": {
         "name": "Local Storage",
-        "text": "We use your browser's local storage to remember your game progress (for each series and mode), your selected series and language, prevent multiple plays per day, and store your game history. This data stays on your device and is not transmitted to our servers."
+        "text": "We use your browser's local storage to remember your game progress (for each series and mode), your selected series and language, prevent multiple plays per day, and store your game history. This data stays on your device and is not transmitted to our servers.",
+        "dailyTotals": "Separately, our servers keep anonymous daily totals: guesses made, games started, finished and shared, and players who had already played on an earlier day. Only the event, the card, the mode, the series and the day are sent: no identifier, and never your game history."
       },
       "vercel": {
         "text": "We use Vercel Analytics to understand how users interact with our website. This service collects anonymous usage data such as page views, user interactions, and performance metrics. Vercel Analytics is privacy-focused and does not use cookies or collect personal information. <a>Learn more</a>"
