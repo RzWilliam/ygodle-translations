@@ -126,11 +126,11 @@
       },
       "spells": {
         "play": "Digite o nome de qualquer Card de Magia de {{game}} e confirme. Cada palpite é comparado com o card do dia em duas pistas: categoria e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o ano do card misterioso é maior ou menor.",
-        "guesses": "Seis. A imagem desfocada do card misterioso fica mais nítida a cada palpite, e duas dicas são liberadas ao longo da partida: o arquétipo, se o card tiver um, depois de 3 palpites, e as iniciais depois de 5."
+        "guesses": "Seis. A imagem desfocada do card misterioso fica mais nítida a cada palpite, e duas dicas são liberadas ao longo da partida: o arquétipo depois de 3 palpites, ou o começo da descrição se o card não tiver um, e as iniciais depois de 5."
       },
       "traps": {
         "play": "Digite o nome de qualquer Card de Armadilha de {{game}} e confirme. Cada palpite é comparado com o card do dia em duas pistas: categoria e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o ano do card misterioso é maior ou menor.",
-        "guesses": "Seis. A imagem desfocada do card misterioso fica mais nítida a cada palpite, e duas dicas são liberadas ao longo da partida: o arquétipo, se o card tiver um, depois de 3 palpites, e as iniciais depois de 5."
+        "guesses": "Seis. A imagem desfocada do card misterioso fica mais nítida a cada palpite, e duas dicas são liberadas ao longo da partida: o arquétipo depois de 3 palpites, ou o começo da descrição se o card não tiver um, e as iniciais depois de 5."
       },
       "overUnder": {
         "play": "Dois monstros de {{game}} aparecem lado a lado, mas só o ATK do monstro da esquerda é mostrado. Diga se o ATK do monstro da direita é maior, igual ou menor.",

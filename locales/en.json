@@ -114,11 +114,11 @@
       },
       "spells": {
         "play": "Type the name of any {{game}} Spell Card and submit it. Each guess is compared with the card of the day on two clues: type and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card's year is higher or lower.",
-        "guesses": "Six. The blurred picture of the mystery card gets clearer after each guess, and two hints unlock along the way: the archetype, if the card has one, after 3 guesses, and the initials after 5."
+        "guesses": "Six. The blurred picture of the mystery card gets clearer after each guess, and two hints unlock along the way: the archetype after 3 guesses, or the start of the description if the card has none, and the initials after 5."
       },
       "traps": {
         "play": "Type the name of any {{game}} Trap Card and submit it. Each guess is compared with the card of the day on two clues: type and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card's year is higher or lower.",
-        "guesses": "Six. The blurred picture of the mystery card gets clearer after each guess, and two hints unlock along the way: the archetype, if the card has one, after 3 guesses, and the initials after 5."
+        "guesses": "Six. The blurred picture of the mystery card gets clearer after each guess, and two hints unlock along the way: the archetype after 3 guesses, or the start of the description if the card has none, and the initials after 5."
       },
       "overUnder": {
         "play": "Two {{game}} monsters appear side by side, but only the ATK of the left one is shown. Decide whether the ATK of the right one is higher, equal or lower.",
