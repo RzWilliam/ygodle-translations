@@ -122,15 +122,15 @@
     "answers": {
       "monsters": {
         "play": "Digite o nome de qualquer monstro de {{game}} e confirme. Cada palpite é comparado com o card do dia em sete pistas: categoria, tipo, Nível, ATK, DEF, Atributo e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o valor do card misterioso é maior ou menor.",
-        "guesses": "Quantos você quiser. Duas dicas são liberadas depois de 5 palpites, e mais duas depois de 10."
+        "guesses": "Quantos você quiser. Duas dicas são liberadas depois de 3 palpites, e mais duas depois de 6."
       },
       "spells": {
         "play": "Digite o nome de qualquer Card de Magia de {{game}} e confirme. Cada palpite é comparado com o card do dia em duas pistas: categoria e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o ano do card misterioso é maior ou menor.",
-        "guesses": "Seis. Não há dicas para liberar, mas a imagem desfocada do card misterioso fica mais nítida a cada palpite."
+        "guesses": "Seis. A imagem desfocada do card misterioso fica mais nítida a cada palpite, e duas dicas são liberadas ao longo da partida: o arquétipo depois de 3 palpites, ou o começo da descrição se o card não tiver um, e as iniciais depois de 5."
       },
       "traps": {
         "play": "Digite o nome de qualquer Card de Armadilha de {{game}} e confirme. Cada palpite é comparado com o card do dia em duas pistas: categoria e ano de lançamento no TCG. Verde com sinal de certo quer dizer que a pista está certa. Vermelho com um X quer dizer que está errada, e uma seta mostra se o ano do card misterioso é maior ou menor.",
-        "guesses": "Seis. Não há dicas para liberar, mas a imagem desfocada do card misterioso fica mais nítida a cada palpite."
+        "guesses": "Seis. A imagem desfocada do card misterioso fica mais nítida a cada palpite, e duas dicas são liberadas ao longo da partida: o arquétipo depois de 3 palpites, ou o começo da descrição se o card não tiver um, e as iniciais depois de 5."
       },
       "overUnder": {
         "play": "Dois monstros de {{game}} aparecem lado a lado, mas só o ATK do monstro da esquerda é mostrado. Diga se o ATK do monstro da direita é maior, igual ou menor.",
@@ -458,7 +458,7 @@
   "privacy": {
     "eyebrow": "Privacidade",
     "title": "Política de armazenamento de dados e rastreamento",
-    "lastUpdated": "Última atualização: 22 de dezembro de 2026",
+    "lastUpdated": "Última atualização: 29 de dezembro de 2026",
     "footer": "Respeitamos sua privacidade e temos o compromisso de proteger seus dados",
     "thanks": "Obrigado por jogar YGOdle!",
     "intro": "Esta política explica quais tecnologias usamos para armazenar dados e medir o uso do nosso site. O site usa principalmente o armazenamento local do navegador (e não cookies tradicionais) para guardar os dados do jogo no seu dispositivo, além de ferramentas de análise que respeitam a privacidade para entender como os jogadores usam o site. Nenhum dos dados que armazenamos localmente contém informações que identifiquem você.",
@@ -507,7 +507,7 @@
       "localStorage": {
         "name": "Armazenamento local",
         "text": "Usamos o armazenamento local do seu navegador para lembrar seu progresso (em cada série e modo), a série e o idioma escolhidos, impedir que o mesmo card seja jogado várias vezes por dia e guardar seu histórico de partidas. Esses dados ficam no seu dispositivo e não são enviados aos nossos servidores.",
-        "dailyTotals": "Além disso, nossos servidores guardam totais diários anônimos: palpites dados, partidas iniciadas, terminadas e compartilhadas, e jogadores que já tinham jogado em um dia anterior. Só o evento, o card, o modo, a série e o dia são enviados: nenhum identificador, e nunca o seu histórico de partidas."
+        "dailyTotals": "Além disso, nossos servidores guardam totais diários anônimos: palpites dados, partidas iniciadas, terminadas e compartilhadas, quantos palpites as partidas alcançam, e jogadores que já tinham jogado em um dia anterior. Só o evento, o card, o modo, a série, o dia e o número do palpite são enviados: nenhum identificador, e nunca o seu histórico de partidas."
       },
       "vercel": {
         "text": "Usamos o Vercel Analytics para entender como os usuários interagem com o nosso site. Esse serviço coleta dados de uso anônimos, como visualizações de página, interações e métricas de desempenho. O Vercel Analytics respeita a privacidade: não usa cookies nem coleta informações pessoais. <a>Saiba mais</a>"

@@ -110,15 +110,15 @@
     "answers": {
       "monsters": {
         "play": "Type the name of any {{game}} monster and submit it. Each guess is compared with the card of the day on seven clues: type, race, level, ATK, DEF, attribute and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card is higher or lower.",
-        "guesses": "As many as you need. Two hints unlock after 5 guesses, and two more after 10."
+        "guesses": "As many as you need. Two hints unlock after 3 guesses, and two more after 6."
       },
       "spells": {
         "play": "Type the name of any {{game}} Spell Card and submit it. Each guess is compared with the card of the day on two clues: type and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card's year is higher or lower.",
-        "guesses": "Six. There are no hints to unlock, but the blurred picture of the mystery card gets clearer after each guess."
+        "guesses": "Six. The blurred picture of the mystery card gets clearer after each guess, and two hints unlock along the way: the archetype after 3 guesses, or the start of the description if the card has none, and the initials after 5."
       },
       "traps": {
         "play": "Type the name of any {{game}} Trap Card and submit it. Each guess is compared with the card of the day on two clues: type and TCG release year. Green with a check means the clue is right. Red with a cross means it is not, and an arrow tells you whether the mystery card's year is higher or lower.",
-        "guesses": "Six. There are no hints to unlock, but the blurred picture of the mystery card gets clearer after each guess."
+        "guesses": "Six. The blurred picture of the mystery card gets clearer after each guess, and two hints unlock along the way: the archetype after 3 guesses, or the start of the description if the card has none, and the initials after 5."
       },
       "overUnder": {
         "play": "Two {{game}} monsters appear side by side, but only the ATK of the left one is shown. Decide whether the ATK of the right one is higher, equal or lower.",
@@ -431,7 +431,7 @@
   "privacy": {
     "eyebrow": "Privacy",
     "title": "Data Storage & Tracking Policy",
-    "lastUpdated": "Last updated: December 22, 2026",
+    "lastUpdated": "Last updated: December 29, 2026",
     "footer": "We respect your privacy and are committed to protecting your data",
     "thanks": "Thank you for playing YGOdle!",
     "intro": "This policy explains what technologies we use to store data and track usage on our website. Our website primarily uses browser local storage (not traditional cookies) to store game data on your device, and privacy-focused analytics to understand how players use it. None of the data we store locally contains personally identifiable information.",
@@ -459,7 +459,7 @@
       "localStorage": {
         "name": "Local Storage",
         "text": "We use your browser's local storage to remember your game progress (for each series and mode), your selected series and language, prevent multiple plays per day, and store your game history. This data stays on your device and is not transmitted to our servers.",
-        "dailyTotals": "Separately, our servers keep anonymous daily totals: guesses made, games started, finished and shared, and players who had already played on an earlier day. Only the event, the card, the mode, the series and the day are sent: no identifier, and never your game history."
+        "dailyTotals": "Separately, our servers keep anonymous daily totals: guesses made, games started, finished and shared, how many guesses games reach, and players who had already played on an earlier day. Only the event, the card, the mode, the series, the day and the number of the guess are sent: no identifier, and never your game history."
       },
       "vercel": {
         "text": "We use Vercel Analytics to understand how users interact with our website. This service collects anonymous usage data such as page views, user interactions, and performance metrics. Vercel Analytics is privacy-focused and does not use cookies or collect personal information. <a>Learn more</a>"
